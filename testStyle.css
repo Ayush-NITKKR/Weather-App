@@ -1,0 +1,12 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.box{
+    height: 200px;
+    width: 200px;
+    border: 40px solid red;
+    padding: 50px;
+    margin: 40px;
+    box-sizing: content-box;
+}
